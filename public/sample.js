@@ -1,0 +1,38 @@
+(function (root) {
+  var html = [
+    '<!doctype html>',
+    '<html>',
+    '<head>',
+    '<meta charset="utf-8">',
+    '<title>Submit your assignment</title>',
+    '<style>',
+    'body{margin:0;font-family:Arial,sans-serif;background:#ffffff;color:#2b2740}',
+    '.bar{background:#E6DCFF;height:24px}',
+    '.card{width:520px;margin:0 auto;padding:24px}',
+    'h1{font-size:22px;margin:0 0 12px}',
+    'h3{font-size:16px;margin:16px 0 8px}',
+    '.hint{color:#B3AECA;font-size:14px;line-height:1.2}',
+    '.row{display:flex;gap:8px;margin:12px 0}',
+    '.row input{flex:1;padding:10px;border:1px solid #E6DFF3;border-radius:8px;font-size:14px}',
+    'textarea{width:100%;height:56px;padding:10px;border:1px solid #E6DFF3;border-radius:8px;box-sizing:border-box}',
+    '.go{background:#7052B8;color:#fff;border:0;border-radius:6px;height:20px;padding:0 8px;font-size:10px}',
+    '.ico{width:18px;height:18px;border:0;background:#CBB9F7;border-radius:50%}',
+    '.foot{font-size:10px;color:#757575;margin-top:24px}',
+    '</style>',
+    '</head>',
+    '<body>',
+    '<div class="bar"></div>',
+    '<div class="card">',
+    '<h1>Submit your assignment</h1>',
+    '<p class="hint">Upload your file and add a short note for your professor. You can edit it until the deadline.</p>',
+    '<h3>Your details</h3>',
+    '<div class="row"><input placeholder="Student name"><input placeholder="Student ID"></div>',
+    '<textarea placeholder="Add a note"></textarea>',
+    '<div class="row"><button class="go">Submit</button><button class="ico"></button></div>',
+    '<p class="foot">Need help? <a href="#">Contact support</a> &middot; <a href="#">Rules</a></p>',
+    '</div>',
+    '</body>',
+    '</html>'
+  ].join('\n');
+  if (typeof module === 'object' && module.exports) module.exports = html; else root.PROOF_SAMPLE = html;
+})(typeof self !== 'undefined' ? self : this);
